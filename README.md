@@ -1,2 +1,5 @@
-# random-fact-2026-05-09T06-22-08.161Z-110random-fact-2026-05-09T06-22-08.161Z-110
-"Daily unique fact: " + steps.code.$return_value.fact
+# Daily Random Fact
+
+The word "toy" comes from an old English word that means "tool."
+
+*Generated on 2026-05-09T06:22:11.300Z*
